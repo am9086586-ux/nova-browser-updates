@@ -1,110 +1,105 @@
+
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NOVA BROWSER | Updates</title>
+
+<title>NOVA BROWSER | UPDATE CENTER</title>
 
 <style>
-* {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
-}
-
 :root {
+    --bg: #07040d;
+    --panel: #130a20;
     --purple: #a855f7;
     --neon: #c084fc;
-    --dark: #080510;
-    --panel: #12091f;
+    --text: #ffffff;
+    --muted: #aaa0b8;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
 }
 
 body {
-    background: var(--dark);
-    color: white;
+    background: var(--bg);
+    color: var(--text);
     font-family: Arial, sans-serif;
-    min-height: 100vh;
     overflow-x: hidden;
 }
 
-/* الخلفية */
 body::before {
     content: "";
     position: fixed;
     inset: 0;
     background:
-        radial-gradient(circle at 20% 20%, #581c8730, transparent 40%),
-        radial-gradient(circle at 80% 80%, #7e22ce25, transparent 40%);
+        radial-gradient(circle at 15% 15%, #7e22ce30, transparent 35%),
+        radial-gradient(circle at 85% 85%, #a855f720, transparent 35%);
     z-index: -1;
 }
 
-/* شريط التنقل */
 header {
+    padding: 22px 7%;
     display: flex;
-    justify-content: space-between;
     align-items: center;
-    padding: 22px 8%;
+    justify-content: space-between;
     border-bottom: 1px solid #a855f730;
-    background: #080510dd;
-    backdrop-filter: blur(15px);
+    background: #090510e8;
 }
 
 .logo {
-    font-size: 26px;
-    font-weight: bold;
     color: var(--neon);
-    letter-spacing: 2px;
-    text-shadow: 0 0 15px var(--purple);
+    font-size: 27px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    text-shadow: 0 0 20px var(--purple);
 }
 
 .logo span {
     color: white;
 }
 
-.status {
-    color: #c084fc;
+.online {
     font-size: 12px;
+    color: #c084fc;
     border: 1px solid #a855f755;
-    padding: 8px 14px;
-    border-radius: 20px;
+    padding: 8px 13px;
+    border-radius: 30px;
 }
 
-/* القسم الرئيسي */
 .hero {
     text-align: center;
-    padding: 85px 20px 50px;
+    padding: 75px 20px 45px;
 }
 
 .hero h1 {
     font-size: clamp(35px, 8vw, 65px);
-    color: white;
-    margin-bottom: 20px;
+    margin-bottom: 18px;
 }
 
 .hero h1 span {
     color: var(--neon);
-    text-shadow: 0 0 25px #a855f7;
+    text-shadow: 0 0 25px var(--purple);
 }
 
 .hero p {
-    color: #a1a1aa;
+    color: var(--muted);
     line-height: 2;
-    max-width: 550px;
-    margin: auto;
 }
 
-/* البطاقات */
 .container {
-    max-width: 950px;
+    width: 92%;
+    max-width: 800px;
     margin: auto;
-    padding: 20px;
 }
 
 .card {
-    background: linear-gradient(145deg, #170b26, #0d0715);
+    background: linear-gradient(145deg, #180b28, #0e0716);
     border: 1px solid #a855f750;
     border-radius: 22px;
-    padding: 28px;
+    padding: 25px;
     margin-bottom: 22px;
     box-shadow: 0 0 25px #7e22ce12;
     transition: 0.3s;
@@ -112,76 +107,98 @@ header {
 
 .card:hover {
     border-color: var(--neon);
-    box-shadow: 0 0 30px #a855f730;
-    transform: translateY(-4px);
+    box-shadow: 0 0 25px #a855f730;
+    transform: translateY(-3px);
 }
 
 .card h2 {
     color: var(--neon);
-    margin-bottom: 15px;
+    margin-bottom: 18px;
 }
 
 .card p {
-    color: #a1a1aa;
-    line-height: 1.9;
+    color: var(--muted);
+    line-height: 2;
 }
 
-/* زر */
-.button {
+.version {
     display: inline-block;
-    margin-top: 20px;
-    padding: 13px 25px;
-    background: linear-gradient(90deg, #7e22ce, #a855f7);
-    color: white;
+    color: #d8b4fe;
+    background: #a855f720;
+    border: 1px solid #a855f750;
+    border-radius: 30px;
+    padding: 8px 15px;
+    margin-bottom: 15px;
+    font-size: 13px;
+}
+
+.download {
+    display: block;
+    text-align: center;
+    margin-top: 25px;
+    padding: 16px;
+    border-radius: 14px;
     text-decoration: none;
-    border-radius: 12px;
+    color: white;
     font-weight: bold;
-    box-shadow: 0 0 20px #a855f740;
+    background: linear-gradient(90deg, #7e22ce, #a855f7);
+    box-shadow: 0 0 25px #a855f740;
     transition: 0.3s;
 }
 
-.button:hover {
+.download:hover {
+    transform: scale(1.03);
     box-shadow: 0 0 35px #a855f780;
-    transform: scale(1.04);
 }
 
-/* الإصدار */
-.version {
-    display: inline-block;
-    background: #a855f720;
-    color: #c084fc;
-    border: 1px solid #a855f750;
-    padding: 7px 13px;
-    border-radius: 20px;
-    font-size: 12px;
-    margin-bottom: 15px;
+.features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+    margin-top: 15px;
 }
 
-/* الفوتر */
+.feature {
+    background: #1a0c29;
+    border: 1px solid #a855f730;
+    padding: 16px;
+    border-radius: 14px;
+    color: #d8b4fe;
+    text-align: center;
+}
+
+.release {
+    border-right: 3px solid var(--purple);
+    padding-right: 15px;
+    margin-top: 20px;
+}
+
+.release h3 {
+    color: #d8b4fe;
+    margin-bottom: 10px;
+}
+
 footer {
     text-align: center;
     padding: 35px 15px;
-    color: #71717a;
+    margin-top: 45px;
     border-top: 1px solid #a855f720;
-    margin-top: 50px;
+    color: #777080;
+    line-height: 2;
 }
 
 footer span {
-    color: #c084fc;
+    color: var(--neon);
 }
 
-/* الحركة */
-@keyframes glow {
-    0%, 100% {
-        text-shadow: 0 0 15px #a855f7;
+@media (max-width: 500px) {
+    .features {
+        grid-template-columns: 1fr;
     }
-    50% {
-        text-shadow: 0 0 35px #c084fc;
-    }
-}
 
-.hero h1 span {
-    animation: glow 3s infinite;
+    header {
+        padding: 18px 5%;
+    }
 }
 </style>
 </head>
@@ -190,50 +207,91 @@ footer span {
 
 <header>
     <div class="logo">N<span>OVA</span></div>
-    <div class="status">● SYSTEM ONLINE</div>
+    <div class="online">● SYSTEM ONLINE</div>
 </header>
 
 <section class="hero">
-    <h1>WELCOME TO <span>NOVA</span></h1>
+    <h1>NOVA <span>UPDATES</span></h1>
     <p>
-        مركز تحديثات متصفح NOVA الرسمي.
-        اكتشف الإصدارات الجديدة والتحديثات
-        والتطويرات القادمة في عالم التصفح.
+        مركز تحديثات متصفح NOVA الرسمي
+        <br>
+        اكتشف الإصدارات الجديدة وحمّل آخر تحديثات المتصفح.
     </p>
 </section>
 
 <div class="container">
 
     <div class="card">
-        <span class="version">OFFICIAL UPDATE CENTER</span>
-        <h2>مركز التحديثات</h2>
+        <span class="version">LATEST VERSION</span>
+
+        <h2>🚀 أحدث إصدار من NOVA</h2>
+
         <p>
-            أهلاً بك في مركز تحديثات NOVA.
-            هنا ستجد آخر أخبار المتصفح
-            والإصدارات الجديدة والتطويرات المستقبلية.
+            الإصدار الحالي:
+            <strong style="color:#c084fc">1.0.0</strong>
+        </p>
+
+        <p>
+            حالة الإصدار: قيد التجهيز
+        </p>
+
+        <p>
+            المنصة: Android
+        </p>
+
+        <a class="download" href="downloads/nova-browser.apk"
+           download>
+            ↓ تحميل NOVA BROWSER APK
+        </a>
+
+        <p style="font-size:12px; margin-top:15px">
+            سيتم تفعيل التحميل بعد رفع ملف APK إلى الموقع.
         </p>
     </div>
 
     <div class="card">
-        <h2>🚀 آخر إصدار</h2>
-        <p>الإصدار الحالي: NOVA Browser</p>
-        <p>حالة النظام: قيد التطوير</p>
-        <p>سيتم إضافة روابط التحميل الرسمية لاحقاً.</p>
+        <h2>✨ مميزات المتصفح</h2>
+
+        <div class="features">
+            <div class="feature">🌌 واجهة مستقبلية</div>
+            <div class="feature">⚡ سرعة التصفح</div>
+            <div class="feature">💜 تصميم بنفسجي</div>
+            <div class="feature">🔒 خصوصية المستخدم</div>
+        </div>
     </div>
 
     <div class="card">
-        <h2>✨ مميزات NOVA</h2>
-        <p>• واجهة مستقبلية احترافية.</p>
-        <p>• تصميم بنفسجي نيوني.</p>
-        <p>• تجربة تصفح عصرية.</p>
-        <p>• مركز تحديثات مستقل.</p>
+        <h2>📋 سجل التحديثات</h2>
+
+        <div class="release">
+            <h3>Version 1.0.0</h3>
+            <p>
+                • إطلاق مركز تحديثات NOVA.
+                <br>
+                • إضافة واجهة بنفسجية جديدة.
+                <br>
+                • تجهيز نظام تحميل التطبيق.
+            </p>
+        </div>
+
+        <div class="release">
+            <h3>Coming Soon</h3>
+            <p>
+                • تحديثات مستقبلية.
+                <br>
+                • تحسينات الأداء.
+                <br>
+                • تطوير تجربة المستخدم.
+            </p>
+        </div>
     </div>
 
 </div>
 
 <footer>
-    <p>© 2026 <span>NOVA BROWSER</span></p>
-    <p>POWERED BY NOVA | CODE</p>
+    © 2026 <span>NOVA BROWSER</span>
+    <br>
+    POWERED BY NOVA | CODE
 </footer>
 
 </body>
