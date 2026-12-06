@@ -47,6 +47,7 @@ header {
     justify-content: space-between;
     border-bottom: 1px solid #a855f730;
     background: #090510e8;
+    backdrop-filter: blur(15px);
 }
 
 .logo {
@@ -82,6 +83,7 @@ header {
 .hero h1 span {
     color: var(--neon);
     text-shadow: 0 0 25px var(--purple);
+    animation: glow 3s infinite;
 }
 
 .hero p {
@@ -191,6 +193,15 @@ footer span {
     color: var(--neon);
 }
 
+@keyframes glow {
+    0%, 100% {
+        text-shadow: 0 0 15px #a855f7;
+    }
+    50% {
+        text-shadow: 0 0 35px #c084fc;
+    }
+}
+
 @media (max-width: 500px) {
     .features {
         grid-template-columns: 1fr;
@@ -232,21 +243,16 @@ footer span {
         </p>
 
         <p>
-            حالة الإصدار: قيد التجهيز
+            حالة الإصدار: متاح للتحميل
         </p>
 
         <p>
             المنصة: Android
         </p>
 
-        <a class="download" href="downloads/nova-browser.apk"
-           download>
+        <a class="download" href="app-debug.apk" download>
             ↓ تحميل NOVA BROWSER APK
         </a>
-
-        <p style="font-size:12px; margin-top:15px">
-            سيتم تفعيل التحميل بعد رفع ملف APK إلى الموقع.
-        </p>
     </div>
 
     <div class="card">
