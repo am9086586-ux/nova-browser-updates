@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NOVA Browser</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #07050d;
+            color: white;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 22px 8%;
+            border-bottom: 1px solid #211632;
+        }
+
+        .logo {
+            font-size: 28px;
+            font-weight: bold;
+            color: #a855f7;
+            letter-spacing: 3px;
+        }
+
+        .hero {
+            min-height: 80vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 30px;
+            background:
+                radial-gradient(ellipse at center,
+                #321052 0%, #100819 40%, #07050d 75%);
+        }
+
+        .hero h1 {
+            font-size: 48px;
+            margin-bottom: 20px;
+        }
+
+        .hero h1 span {
+            color: #b65cff;
+        }
+
+        .hero p {
+            color: #b8a9c9;
+            font-size: 17px;
+            line-height: 1.8;
+            max-width: 550px;
+        }
+
+        .download {
+            margin-top: 35px;
+            padding: 16px 40px;
+            background: linear-gradient(135deg,
+                #9333ea, #6d28d9);
+            border-radius: 14px;
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 0 30px #7e22ce55;
+            transition: 0.3s;
+        }
+
+        .download:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 40px #a855f7;
+        }
+
+        .version {
+            margin-top: 18px;
+            color: #8b7a9f;
+            font-size: 13px;
+        }
+
+        .section {
+            padding: 60px 8%;
+            text-align: center;
+        }
+
+        .section h2 {
+            color: #c084fc;
+            margin-bottom: 25px;
+        }
+
+        .card {
+            background: #110b1b;
+            border: 1px solid #38204f;
+            border-radius: 18px;
+            padding: 25px;
+            max-width: 600px;
+            margin: auto;
+            box-shadow: 0 0 25px #7e22ce10;
+        }
+
+        .card p {
+            color: #b8a9c9;
+            line-height: 2;
+        }
+
+        footer {
+            text-align: center;
+            padding: 25px;
+            border-top: 1px solid #211632;
+            color: #756580;
+            font-size: 13px;
+        }
+
+        @media (max-width: 600px) {
+            .hero h1 {
+                font-size: 34px;
+            }
+
+            header {
+                padding: 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">NOVA</div>
+    <div style="color:#a855f7;">BROWSER</div>
+</header>
+
+<section class="hero">
+
+    <h1>
+        اكتشف الإنترنت مع
+        <span>NOVA</span>
+    </h1>
+
+    <p>
+        متصفحك الخاص بتجربة استثنائية.
+        سرعة، أناقة، وخصوصية في عالم رقمي
+        مصمم خصيصاً لك.
+    </p>
+
+    <a href="#" class="download">
+        تحميل المتصفح
+    </a>
+
+    <div class="version">
+        NOVA Browser | Android
+    </div>
+
+</section>
+
+<section class="section">
+
+    <h2>آخر التحديثات</h2>
+
+    <div class="card">
+        <h3 style="color:#c084fc; margin-bottom:15px;">
+            قريباً
+        </h3>
+
+        <p>
+            سيتم نشر آخر تحديثات متصفح NOVA
+            هنا بشكل مستمر.
+        </p>
+    </div>
+
+</section>
+
+<footer>
+    © 2026 NOVA Browser — All Rights Reserved
+</footer>
+
+</body>
+</html>
